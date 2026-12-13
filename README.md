@@ -29,9 +29,9 @@ A web application to manage departments, teachers, courses, students and results
 </details>
 
 <details>
-<summary><b>Student profile, marks and CGPA</b></summary>
+<summary><b>Teachers</b></summary>
 
-![Student profile](docs/screenshots/student-profile.png)
+![Teachers](docs/screenshots/teachers.png)
 </details>
 
 <details>
@@ -40,11 +40,7 @@ A web application to manage departments, teachers, courses, students and results
 ![Courses](docs/screenshots/courses.png)
 </details>
 
-<details>
-<summary><b>MySQL database</b></summary>
 
-![Database in phpMyAdmin](docs/screenshots/database.png)
-</details>
 
 ## ✨ Features
 
